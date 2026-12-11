@@ -13,7 +13,7 @@ Selected feature screenplays, television pilots, and short scripts below. Script
 ## ARANEA
 *Feature Film | Satirical Folk-Horror*
 
-Days after his mother’s suspicious death, a sensitive 10-year-old boy arrives at his uncle’s Devonshire estate for a shooting weekend - where he becomes the willing vessel for an ancient arachnid entity reborn from her corpse, helping it spin his abusive family’s doom.
+On New Year’s Eve 1999, days after his mother’s suspicious death, a sensitive 10-year-old boy arrives at his uncle’s Devonshire estate for a shooting weekend - where he becomes the willing vessel for an ancient arachnid entity reborn from her corpse, helping it spin his abusive family’s doom.
 
 [REQUEST SCREENPLAY](mailto:burycharlie@gmail.com?subject=Script%20Request%3A%20Aranea)
 
