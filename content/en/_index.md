@@ -9,14 +9,12 @@ omit_header_text: true
 
 ## Screenwriter 
 
-Stories of moral conflict, psychological tension, and human vulnerability - driven by dramatic momentum and vivid cinematic scale.
+Elevated genre cinema and darkly comic television — exploring outsiders, myth, and the myriad edges of human psychology.
 
 ---
 
-Available for representation inquiries, original commissions, and development.
-
 <p>
-  <a href="/screenplays/">Explore Screenplays</a> &nbsp;|&nbsp; 
+  <a href="/screenplays/">View Selected Work</a> &nbsp;|&nbsp; 
   <a href="mailto:burycharlie@gmail.com">Get in Touch</a>
 </p>
 
