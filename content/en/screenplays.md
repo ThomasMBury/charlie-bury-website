@@ -14,6 +14,7 @@ Scripts and pitch decks available on request.
 
 ## ARANEA
 *Feature Film | Satirical Folk-Horror*
+
 On New Year’s Eve 1999, days after his mother’s suspicious suicide, a hyper-sensitive 10-year-old boy arrives at his wealthy uncle’s Devonshire estate for a shooting weekend — where he becomes the willing vessel for an ancient arachnid entity reborn from her corpse, helping it spin his abusive family’s doom.
 
 [REQUEST SCREENPLAY](mailto:burycharlie@gmail.com?subject=Script%20Request%3A%20Aranea)
@@ -31,6 +32,7 @@ Starving in the arid wasteland outside Eden, the First Family’s exhausted elde
 
 ## LATE DIAGNOSIS
 *Half-Hour TV Pilot | Comedy-Drama* 
+
 After receiving a late autism diagnosis in his twenties, a rigid Londoner sets out to reinvent his social and romantic life — only to find that dropping his mask triggers a minefield of awkwardness, misfires, and messy human connection.
 *Informed by lived experience. Previously developed with On The Hill Pictures.*
 
