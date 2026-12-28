@@ -14,8 +14,6 @@ Charlie has developed original television with executive producer Esther Springe
 
 Backed by a prolific work ethic, he maintains an active writer’s slate spanning feature specs, original pilots, and series bibles. The screenplays featured on this website represent only a curated preview - Charlie maintains an extensive portfolio of developed concepts, treatments, and scripts across multiple genres, readily available for discussion with prospective agents, managers, and production companies.
 
-Alongside his writing, Charlie provides select **[script consultancy services](/consulting/)**, collaborating with writers, directors, and producers to hone narratives ready for the marketplace.
-
 <div style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid #e5e5e5;">
   <p style="font-size: 1.1rem; font-weight: bold; margin-bottom: 0.5rem;">Representation & Inquiries</p>
   <p style="color: #555555; margin-bottom: 1.5rem;">For representation inquiries, script requests, writing commissions, or consultancy work:</p>
