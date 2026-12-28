@@ -7,6 +7,7 @@ omit_header_text: true
 <div class="portfolio-content">
 
 **Selected Work**
+
 Scripts and pitch decks available on request.
 
 ---
