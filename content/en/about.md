@@ -6,17 +6,13 @@ omit_header_text: true
 
 <div class="portfolio-content">
 
-**Charlie Bury** is a UK-based screenwriter crafting character-driven drama and comedy, high-concept genre, and emotionally cathartic stories.
+**Charlie Bury** is a Yorkshire-based screenwriter working across elevated genre features and character-driven television comedy-drama. Drawn to outsider perspectives, ancient myth, and dark satirical bite, his work pairs high-concept story engines with intense psychological depth.
 
-Drawn to high stakes and visceral, cinematic storytelling, his voice ranges from biting satirical folk-horror to sweeping biblical epics and witty comedy-drama.
+Before focusing on screenwriting, Charlie spent a decade in independent film acquisitions and script development — serving as Acquisitions Manager at Bankside Films in London, a longtime acquisitions reader for Protagonist Pictures, and a selected participant in Screen Yorkshire’s ScriptEd cohort.
 
-Charlie has developed original television with executive producer Esther Springer and producer Michael Graf at On The Hill Pictures.
-
-Backed by a prolific work ethic, he maintains an active writer’s slate spanning feature specs, original pilots, and series bibles. The screenplays featured on this website represent only a curated preview - Charlie maintains an extensive portfolio of developed concepts, treatments, and scripts across multiple genres, readily available for discussion with prospective agents, managers, and production companies.
+Across television, he recently developed his original half-hour comedy-drama LATE DIAGNOSIS with executive producer Esther Springer and producer Michael Graf at On The Hill Pictures.
 
 <div style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid #e5e5e5;">
-  <p style="font-size: 1.1rem; font-weight: bold; margin-bottom: 0.5rem;">Representation & Inquiries</p>
-  <p style="color: #555555; margin-bottom: 1.5rem;">For representation inquiries, script requests, writing commissions, or consultancy work:</p>
   <a href="mailto:burycharlie@gmail.com" style="display: inline-block; padding: 12px 24px; background-color: #8B0000; color: #ffffff; text-decoration: none; font-weight: bold; border-radius: 4px; font-size: 0.85rem; letter-spacing: 1px; text-transform: uppercase;">Get in Touch</a>
 </div>
 
